@@ -8,7 +8,7 @@ produced according to an established protocol.
 
 **MRI Multi-Atlas:** set of atlases sharing the same acquisition and segmentation protocol.
 
-**Target:** atlas where the segmentation is missing.
+**Target:** an to be atlas, where the segmentation is missing and must be estimated with some method.
 
 **Segmentation Propagation and Label Fusion:** algorithmic method to infer the missing segmentation
 of a target, propagating the segmentations of a Multi-Atlas and then fusing the labels together to
